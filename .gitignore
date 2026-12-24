@@ -1,0 +1,7 @@
+runs/
+*.log
+*.vvp
+*.out
+*.dot
+__pycache__/
+*.tmp
