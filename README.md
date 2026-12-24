@@ -83,3 +83,31 @@ This is an educational ASIC implementation using default OpenLane timing constra
 - Parameterized counter architecture
 - Arithmetic logic unit implementation
 - RISC-V processor development
+
+## Implementation Results
+
+### 1. RTL Simulation - GTKWave
+
+Functional verification of the 4-bit synchronous counter,
+including reset, increment and overflow from 15 to 0.
+
+![RTL Simulation](waveform.png)
+
+### 2. Logic Synthesis - Yosys
+
+Conversion of Verilog RTL into a synthesized logic netlist.
+
+![Logic Synthesis](synthesis_netlist.png)
+
+### 3. Physical Design - KLayout
+
+Final GDSII layout implemented using SKY130 130nm technology.
+
+![Physical Layout](layout.png)
+
+### 4. Physical Verification - OpenLane2
+
+Successful completion of all 78 flow stages with zero DRC,
+LVS and antenna violations.
+
+![Physical Verification](verification.png)
